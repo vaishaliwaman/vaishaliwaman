@@ -1,4 +1,4 @@
-## I am a protein bioinformatician passionate about learning, exploring new computational approaches and sharing knowledge. I aim to develop bioinformatics resources, share computational workflows and collaborate with fellow researchers while continuously expanding my technical skills.
+I am a protein bioinformatician passionate about learning, exploring new computational approaches and sharing knowledge. I aim to develop bioinformatics resources, share computational workflows and collaborate with fellow researchers while continuously expanding my technical skills.
 
 <!--
 **vaishaliwaman/vaishaliwaman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
